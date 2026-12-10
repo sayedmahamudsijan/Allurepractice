@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Verify the addition of two numbers","22","additionTest","Surefire suite","2026-12-09","passed","2026-12-09","FirstTest","Surefire test","FirstTest","additionTest"
+"","1","multiplication","Surefire suite","2026-12-09","passed","2026-12-09","MultiplicaitonTest","Surefire test","MultiplicaitonTest","multiplication"

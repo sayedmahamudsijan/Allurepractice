@@ -1,0 +1,1 @@
+[{"uid":"9b2a96d0a3620df8","name":"additionTest","time":{"start":1796811176726,"stop":1796811176748,"duration":22},"status":"passed","severity":"critical"},{"uid":"d8b2be22cbcde7b3","name":"multiplication","time":{"start":1796811176861,"stop":1796811176862,"duration":1},"status":"passed","severity":"normal"}]
