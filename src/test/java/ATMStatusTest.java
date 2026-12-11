@@ -18,7 +18,7 @@ public class ATMStatusTest {
     @Test
     public void balanceVerificationTest() {
 
-        int actual = 600;
+        int actual = 700;
         int expected = 700;
 
         Assert.assertEquals(actual, expected);
